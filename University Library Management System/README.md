@@ -1,4 +1,4 @@
-# Program 7 – University Library Management System
+# University Library Management System - program 7
 
 ## Description
 
