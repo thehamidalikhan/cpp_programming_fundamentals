@@ -1,4 +1,4 @@
-# Program 8 – University Parking Management System
+# University Parking Management System - Program 8
 
 ## Description
 
