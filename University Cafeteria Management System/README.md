@@ -1,4 +1,4 @@
-# Program 6 – University Cafeteria Management System
+# University Cafeteria Management System - Program 6
 
 ## Description
 
