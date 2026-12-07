@@ -1,4 +1,4 @@
-# Program 4 – Student Attendance System
+# Student Attendance System - Program 4
 
 ## Description
 
