@@ -1,4 +1,4 @@
-# Program 5 – Scholarship Eligibility System
+# Scholarship Eligibility System - Program 5
 
 ## Description
 
