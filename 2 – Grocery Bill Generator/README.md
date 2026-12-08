@@ -1,4 +1,4 @@
-# Program 2 – Grocery Bill Generator
+# Grocery Bill Generator - Program 2
 
 ## Description
 
