@@ -1,4 +1,4 @@
-# Program 1 – Student Information Display
+# Student Information Display - Program 1
 
 ## Description
 
