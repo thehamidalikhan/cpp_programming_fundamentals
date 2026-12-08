@@ -1,4 +1,4 @@
-# Program 3 – Student Result Card Generator
+# Student Result Card Generator - Program 3
 
 ## Description
 
